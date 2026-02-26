@@ -1,0 +1,2427 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NJCG - Natural Juice Company Group - FLAVOR™ - Jus naturels premium de Garoua, Cameroun. Baobab, Oseille, Gingembre 100% naturels.">
+    <meta name="keywords" content="jus naturels, NJCG, FLAVOR, Garoua, Cameroun, Baobab, Oseille, Gingembre, investissement">
+    <title>NJCG - FLAVOR™ | Jus Naturels Premium du Cameroun</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-green: #1B5E20;
+            --secondary-orange: #E65100;
+            --accent-cream: #FFF8E1;
+            --text-dark: #212121;
+            --gold-accent: #FFD700;
+            --light-green: #4CAF50;
+            --dark-bg: #1B1B1B;
+            --white: #FFFFFF;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Poppins', sans-serif;
+            
+            --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow-soft: 0 4px 20px rgba(0,0,0,0.08);
+            --shadow-medium: 0 8px 30px rgba(0,0,0,0.12);
+            --shadow-strong: 0 15px 50px rgba(0,0,0,0.2);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+            background: var(--white);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        button {
+            cursor: pointer;
+            border: none;
+            outline: none;
+            font-family: var(--font-body);
+        }
+        
+        /* ===== UTILITY CLASSES ===== */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        .section-padding {
+            padding: 100px 0;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            animation: fadeInUp 0.6s ease;
+        }
+        
+        .badge-natural {
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(27,94,32,0.3);
+        }
+        
+        .badge-gold {
+            background: linear-gradient(135deg, var(--gold-accent), #FFA000);
+            color: var(--text-dark);
+            box-shadow: 0 4px 15px rgba(255,215,0,0.3);
+        }
+        
+        .section-title {
+            font-size: 48px;
+            color: var(--text-dark);
+            text-align: center;
+            margin-bottom: 16px;
+            position: relative;
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 60px;
+            font-weight: 400;
+            animation: fadeInUp 1s ease;
+        }
+        
+        .title-decoration {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-green), var(--secondary-orange));
+            margin: 16px auto 24px;
+            border-radius: 2px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.2);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+            z-index: -1;
+        }
+        
+        .btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: var(--white);
+            box-shadow: 0 8px 25px rgba(27,94,32,0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(27,94,32,0.4);
+        }
+        
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--secondary-orange), #FF6F00);
+            color: var(--white);
+            box-shadow: 0 8px 25px rgba(230,81,0,0.3);
+        }
+        
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(230,81,0,0.4);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--white);
+            color: var(--white);
+        }
+        
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-green);
+            transform: translateY(-3px);
+        }
+        
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes rotateIn {
+            from {
+                opacity: 0;
+                transform: rotate(-180deg) scale(0);
+            }
+            to {
+                opacity: 1;
+                transform: rotate(0) scale(1);
+            }
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* ===== NAVBAR GLASSMORPHISM ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition-smooth);
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .navbar.scrolled {
+            background: rgba(255,255,255,0.98);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding: 12px 0;
+        }
+        
+        .navbar-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .navbar-logo {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        
+        .logo-main {
+            font-family: var(--font-heading);
+            font-size: 32px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 1px;
+        }
+        
+        .logo-sub {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--secondary-orange);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .navbar-menu {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+            align-items: center;
+        }
+        
+        .navbar-menu a {
+            font-weight: 500;
+            font-size: 16px;
+            color: var(--white);
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+        
+        .navbar.scrolled .navbar-menu a {
+            color: var(--text-dark);
+        }
+        
+        .navbar-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary-orange);
+            transition: width 0.3s ease;
+        }
+        
+        .navbar-menu a:hover::after {
+            width: 100%;
+        }
+        
+        .navbar-cta {
+            padding: 12px 28px;
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-orange));
+            color: var(--white) !important;
+            border-radius: 50px;
+            font-weight: 600;
+            animation: pulse 2s infinite;
+            box-shadow: 0 4px 15px rgba(27,94,32,0.3);
+        }
+        
+        .navbar-cta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 25px rgba(27,94,32,0.4);
+        }
+        
+        .navbar-cta::after {
+            display: none;
+        }
+        
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: var(--white);
+            transition: var(--transition-smooth);
+            border-radius: 2px;
+        }
+        
+        .navbar.scrolled .hamburger span {
+            background: var(--text-dark);
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(27,94,32,0.85), rgba(230,81,0,0.75));
+            z-index: -1;
+        }
+        
+        .hero-content {
+            text-align: center;
+            color: var(--white);
+            z-index: 10;
+            max-width: 900px;
+            padding: 0 24px;
+        }
+        
+        .hero-badge {
+            margin-bottom: 30px;
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .hero-title {
+            font-size: 72px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            animation: fadeInUp 1s ease;
+            text-shadow: 2px 4px 10px rgba(0,0,0,0.3);
+        }
+        
+        .hero-title-line1 {
+            display: block;
+            color: var(--white);
+        }
+        
+        .hero-title-line2 {
+            display: block;
+            background: linear-gradient(90deg, var(--gold-accent), var(--accent-cream));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-subtitle {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            animation: fadeInUp 1.2s ease;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .hero-description {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            animation: fadeInUp 1.4s ease;
+            line-height: 1.8;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1.6s ease;
+        }
+        
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+            z-index: 10;
+        }
+        
+        .scroll-indicator i {
+            font-size: 32px;
+            color: var(--white);
+        }
+        
+        .hero-stats {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.4);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            z-index: 10;
+        }
+        
+        .hero-stats-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: var(--white);
+            font-weight: 600;
+            text-align: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .hero-stat-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .hero-stat-item i {
+            color: var(--gold-accent);
+        }
+        
+        /* ===== ABOUT SECTION ===== */
+        .about {
+            background: linear-gradient(to bottom, var(--white), var(--accent-cream));
+            position: relative;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+        
+        .about-text h2 {
+            font-size: 42px;
+            color: var(--primary-green);
+            margin-bottom: 24px;
+        }
+        
+        .about-text p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.9;
+        }
+        
+        .about-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .about-values {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .value-card {
+            background: var(--white);
+            padding: 40px 24px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition-smooth);
+        }
+        
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .value-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .value-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 12px;
+        }
+        
+        .value-text {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .about-counters {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            text-align: center;
+        }
+        
+        .counter-item {
+            padding: 30px;
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: var(--white);
+            border-radius: 16px;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .counter-number {
+            font-size: 48px;
+            font-weight: 800;
+            font-family: var(--font-heading);
+            margin-bottom: 8px;
+        }
+        
+        .counter-label {
+            font-size: 16px;
+            font-weight: 600;
+            opacity: 0.95;
+        }
+        
+        /* ===== PRODUCTS SECTION ===== */
+        .products {
+            background: var(--white);
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .product-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .product-image-wrapper {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        
+        .product-card:hover .product-image {
+            transform: scale(1.1);
+        }
+        
+        .product-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, rgba(0,0,0,0.8));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 24px;
+        }
+        
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+        
+        .product-overlay-text {
+            color: var(--white);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            z-index: 10;
+        }
+        
+        .badge-baobab {
+            background: var(--primary-green);
+            color: var(--white);
+        }
+        
+        .badge-oseille {
+            background: #C62828;
+            color: var(--white);
+        }
+        
+        .badge-gingembre {
+            background: var(--secondary-orange);
+            color: var(--white);
+        }
+        
+        .product-content {
+            padding: 30px;
+        }
+        
+        .product-title {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .product-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+        
+        .product-tag {
+            background: var(--accent-cream);
+            color: var(--primary-green);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        
+        .product-btn {
+            width: 100%;
+            padding: 14px;
+            background: transparent;
+            border: 2px solid var(--primary-green);
+            color: var(--primary-green);
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+        
+        .product-btn:hover {
+            background: var(--primary-green);
+            color: var(--white);
+        }
+        
+        .products-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 80px;
+        }
+        
+        .gallery-item {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+            position: relative;
+            height: 400px;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        /* ===== WHY US SECTION ===== */
+        .why-us {
+            background: linear-gradient(135deg, var(--primary-green), #2E7D32);
+            color: var(--white);
+        }
+        
+        .why-us .section-title {
+            color: var(--white);
+        }
+        
+        .why-us .section-subtitle {
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .advantage-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px 30px;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: var(--transition-smooth);
+            text-align: center;
+        }
+        
+        .advantage-card:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-10px);
+        }
+        
+        .advantage-icon {
+            font-size: 56px;
+            margin-bottom: 20px;
+            animation: rotateIn 1s ease;
+        }
+        
+        .advantage-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .advantage-text {
+            font-size: 15px;
+            opacity: 0.95;
+            line-height: 1.7;
+        }
+        
+        .testimonial {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 40px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .testimonial-quote {
+            font-size: 28px;
+            font-style: italic;
+            font-family: var(--font-heading);
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        
+        .testimonial-author {
+            font-size: 18px;
+            font-weight: 600;
+            opacity: 0.9;
+        }
+        
+        /* ===== INVEST SECTION ===== */
+        .invest {
+            background: linear-gradient(to bottom, var(--accent-cream), var(--white));
+            position: relative;
+        }
+        
+        .invest::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231B5E20' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.4;
+            z-index: 0;
+        }
+        
+        .invest .container {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .invest-intro {
+            max-width: 900px;
+            margin: 0 auto 60px;
+            text-align: center;
+        }
+        
+        .invest-intro p {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.9;
+        }
+        
+        .invest-benefits {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+        
+        .benefit-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: var(--shadow-soft);
+            text-align: center;
+            transition: var(--transition-smooth);
+            border-top: 4px solid var(--primary-green);
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .benefit-icon {
+            font-size: 48px;
+            color: var(--secondary-orange);
+            margin-bottom: 20px;
+        }
+        
+        .benefit-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 12px;
+        }
+        
+        .benefit-text {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        .invest-form-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 60px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .invest-form-title {
+            font-size: 32px;
+            color: var(--primary-green);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+        
+        .form-group {
+            position: relative;
+        }
+        
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+        
+        .form-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+        
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid #E0E0E0;
+            border-radius: 12px;
+            font-size: 16px;
+            font-family: var(--font-body);
+            transition: var(--transition-smooth);
+            background: var(--white);
+        }
+        
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(27,94,32,0.1);
+        }
+        
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-submit {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: var(--white);
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            margin-top: 16px;
+            box-shadow: 0 8px 25px rgba(27,94,32,0.3);
+        }
+        
+        .form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(27,94,32,0.4);
+        }
+        
+        .form-submit:active {
+            transform: translateY(-1px);
+        }
+        
+        .form-legal {
+            text-align: center;
+            font-size: 13px;
+            color: #999;
+            margin-top: 20px;
+        }
+        
+        /* ===== CONTACT SECTION ===== */
+        .contact {
+            background: linear-gradient(to bottom, var(--white), var(--accent-cream));
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 24px;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition-smooth);
+        }
+        
+        .contact-info-item:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .contact-icon {
+            font-size: 32px;
+            color: var(--secondary-orange);
+            min-width: 40px;
+        }
+        
+        .contact-info-text h3 {
+            font-size: 20px;
+            color: var(--primary-green);
+            margin-bottom: 8px;
+        }
+        
+        .contact-info-text p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 12px;
+        }
+        
+        .social-link {
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: var(--white);
+            border-radius: 50%;
+            font-size: 20px;
+            transition: var(--transition-smooth);
+        }
+        
+        .social-link:hover {
+            transform: translateY(-5px) rotate(360deg);
+            box-shadow: 0 8px 20px rgba(27,94,32,0.3);
+        }
+        
+        .contact-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .contact-form h3 {
+            font-size: 28px;
+            color: var(--primary-green);
+            margin-bottom: 30px;
+        }
+        
+        .map-placeholder {
+            margin-top: 60px;
+            height: 400px;
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 24px;
+            font-weight: 600;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--dark-bg);
+            color: var(--white);
+            padding: 80px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+        
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-size: 36px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--light-green), var(--gold-accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .footer-tagline {
+            font-size: 16px;
+            opacity: 0.9;
+            line-height: 1.7;
+        }
+        
+        .footer-section h4 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--gold-accent);
+        }
+        
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .footer-links a {
+            font-size: 15px;
+            opacity: 0.85;
+            transition: var(--transition-smooth);
+            display: inline-block;
+        }
+        
+        .footer-links a:hover {
+            opacity: 1;
+            color: var(--gold-accent);
+            transform: translateX(5px);
+        }
+        
+        .newsletter-form {
+            display: flex;
+            gap: 12px;
+            margin-top: 16px;
+        }
+        
+        .newsletter-input {
+            flex: 1;
+            padding: 14px 20px;
+            border: 2px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.1);
+            color: var(--white);
+            border-radius: 50px;
+            font-size: 15px;
+        }
+        
+        .newsletter-input::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+        
+        .newsletter-btn {
+            padding: 14px 28px;
+            background: linear-gradient(135deg, var(--secondary-orange), #FF6F00);
+            color: var(--white);
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+        
+        .newsletter-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(230,81,0,0.4);
+        }
+        
+        .footer-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold-accent), transparent);
+            margin: 40px 0;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+        }
+        
+        .footer-copyright {
+            font-size: 15px;
+            opacity: 0.85;
+            margin-bottom: 12px;
+        }
+        
+        .footer-made-with {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        
+        .footer-made-with i {
+            color: #E91E63;
+            animation: pulse 2s infinite;
+        }
+        
+        /* ===== BACK TO TOP BUTTON ===== */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+            box-shadow: 0 6px 20px rgba(27,94,32,0.3);
+            z-index: 999;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(27,94,32,0.5);
+        }
+        
+        /* ===== TOAST NOTIFICATION ===== */
+        .toast {
+            position: fixed;
+            top: 100px;
+            right: 30px;
+            background: var(--white);
+            padding: 20px 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-strong);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            z-index: 10000;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateX(400px);
+            transition: var(--transition-smooth);
+        }
+        
+        .toast.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(0);
+        }
+        
+        .toast-icon {
+            font-size: 28px;
+        }
+        
+        .toast-success .toast-icon {
+            color: var(--primary-green);
+        }
+        
+        .toast-error .toast-icon {
+            color: #D32F2F;
+        }
+        
+        .toast-message {
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+        
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 1024px) {
+            .section-title {
+                font-size: 40px;
+            }
+            
+            .hero-title {
+                font-size: 56px;
+            }
+            
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-values,
+            .about-counters {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .invest-benefits {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .navbar-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 280px;
+                height: 100vh;
+                background: rgba(255,255,255,0.98);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 100px 40px 40px;
+                gap: 24px;
+                box-shadow: -4px 0 20px rgba(0,0,0,0.1);
+                transition: right 0.4s ease;
+            }
+            
+            .navbar-menu.active {
+                right: 0;
+            }
+            
+            .navbar-menu a {
+                color: var(--text-dark) !important;
+                font-size: 18px;
+            }
+            
+            .hamburger {
+                display: flex;
+            }
+            
+            .hero-title {
+                font-size: 42px;
+            }
+            
+            .hero-subtitle {
+                font-size: 18px;
+            }
+            
+            .hero-description {
+                font-size: 16px;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .hero-buttons .btn {
+                width: 100%;
+            }
+            
+            .hero-stats-container {
+                flex-direction: column;
+                gap: 12px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+            
+            .section-subtitle {
+                font-size: 16px;
+            }
+            
+            .about-values,
+            .about-counters,
+            .products-grid,
+            .advantages-grid,
+            .invest-benefits,
+            .products-gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .invest-form-wrapper {
+                padding: 40px 24px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 48px;
+                height: 48px;
+                font-size: 20px;
+            }
+            
+            .toast {
+                right: 20px;
+                left: 20px;
+                max-width: calc(100% - 40px);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 16px;
+            }
+            
+            .section-padding {
+                padding: 60px 0;
+            }
+            
+            .hero-title {
+                font-size: 36px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+            
+            .invest-form-wrapper,
+            .contact-form {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="#home" class="navbar-logo">
+                <div class="logo-main">NJCG</div>
+                <div class="logo-sub">FLAVOR™</div>
+            </a>
+            
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#products">Produits</a></li>
+                <li><a href="#invest">Investir</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#invest" class="navbar-cta">Devenir Actionnaire</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <img src="https://www.genspark.ai/api/files/s/qquOgu65" alt="NJCG Team" class="hero-background">
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="badge badge-natural hero-badge">🌿 100% Naturel</div>
+            
+            <h1 class="hero-title">
+                <span class="hero-title-line1">L'Authenticité de</span>
+                <span class="hero-title-line2">la Nature en Bouteille</span>
+            </h1>
+            
+            <p class="hero-subtitle">FLAVOR™ — Jus Naturels Premium</p>
+            
+            <p class="hero-description">
+                Découvrez nos saveurs authentiques : Baobab, Oseille & Gingembre, 100% naturels sans conservateurs. Fabriqués avec passion à Garoua, Cameroun.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">🍹 Découvrir nos Produits</a>
+                <a href="#invest" class="btn btn-outline">📈 Investir dans NJCG</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        
+        <div class="hero-stats">
+            <div class="container">
+                <div class="hero-stats-container">
+                    <div class="hero-stat-item">
+                        <i class="fas fa-trophy"></i>
+                        <span>3 Saveurs Uniques</span>
+                    </div>
+                    <div class="hero-stat-item">
+                        <i class="fas fa-leaf"></i>
+                        <span>100% Naturel</span>
+                    </div>
+                    <div class="hero-stat-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Garoua, Cameroun</span>
+                    </div>
+                    <div class="hero-stat-item">
+                        <i class="fas fa-users"></i>
+                        <span>+100 Clients Satisfaits</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="badge badge-natural" style="margin: 0 auto 30px; display: table;">Notre Histoire</div>
+            <h2 class="section-title">Natural Juice Company Group</h2>
+            <div class="title-decoration"></div>
+            <p class="section-subtitle">Une Entreprise Née de la Passion pour la Nature Africaine</p>
+            
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <h2>Qui Sommes-Nous ?</h2>
+                    <p>
+                        <strong>NJCG</strong> est une entreprise innovante née à <strong>Garoua</strong>, au cœur du <strong>Cameroun</strong>. Notre passion : transformer les trésors naturels d'Afrique — le Baobab ancestral, l'Oseille revigorante et le Gingembre tonifiant — en boissons saines et délicieuses.
+                    </p>
+                    <p>
+                        Chaque bouteille <strong>FLAVOR™</strong> est une promesse : <strong>100% naturel, sans conservateurs, fabriqué avec amour</strong>. Nous croyons en la puissance des ingrédients locaux et en l'authenticité du goût africain.
+                    </p>
+                    <p>
+                        Notre mission est de promouvoir une alimentation saine tout en valorisant les ressources naturelles du Cameroun. Nous travaillons avec des producteurs locaux pour garantir la qualité et la fraîcheur de nos produits.
+                    </p>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://www.genspark.ai/api/files/s/OChUbb5t" alt="NJCG Products">
+                </div>
+            </div>
+            
+            <div class="about-values reveal">
+                <div class="value-card">
+                    <div class="value-icon">🌿</div>
+                    <div class="value-title">100% Naturel</div>
+                    <p class="value-text">Ingrédients purs, sans additifs ni conservateurs chimiques</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">⭐</div>
+                    <div class="value-title">Qualité Premium</div>
+                    <p class="value-text">Sélection rigoureuse des meilleurs fruits et plantes</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">🚀</div>
+                    <div class="value-title">Innovation</div>
+                    <p class="value-text">Techniques modernes respectant traditions ancestrales</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">🌍</div>
+                    <div class="value-title">Made in Africa</div>
+                    <p class="value-text">Fiers de nos racines camerounaises et africaines</p>
+                </div>
+            </div>
+            
+            <div class="about-counters reveal">
+                <div class="counter-item">
+                    <div class="counter-number" data-target="3">0</div>
+                    <div class="counter-label">Saveurs Uniques</div>
+                </div>
+                
+                <div class="counter-item">
+                    <div class="counter-number" data-target="100">0</div>
+                    <div class="counter-label">% Ingrédients Naturels</div>
+                </div>
+                
+                <div class="counter-item">
+                    <div class="counter-number" data-target="1">0</div>
+                    <div class="counter-label">Ville — Garoua</div>
+                </div>
+                
+                <div class="counter-item">
+                    <div class="counter-number" data-target="100">0</div>
+                    <div class="counter-label">+ Clients Satisfaits</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products section-padding" id="products">
+        <div class="container">
+            <div class="badge badge-natural" style="margin: 0 auto 30px; display: table;">Nos Saveurs</div>
+            <h2 class="section-title">Découvrez FLAVOR™</h2>
+            <div class="title-decoration"></div>
+            <p class="section-subtitle">Chaque saveur raconte une histoire naturelle</p>
+            
+            <div class="products-grid">
+                <!-- BAOBAB -->
+                <div class="product-card reveal">
+                    <div class="product-image-wrapper">
+                        <img src="https://www.genspark.ai/api/files/s/nrjcVJRg" alt="FLAVOR Baobab" class="product-image">
+                        <div class="product-badge badge-baobab">Saveur Douce</div>
+                        <div class="product-overlay">
+                            <p class="product-overlay-text">
+                                Le Baobab, arbre millénaire d'Afrique, offre un fruit aux vertus exceptionnelles. Riche en nutriments, notre jus de Baobab est une expérience gustative unique.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">FLAVOR™ Baobab</h3>
+                        <p class="product-description">
+                            Issu du fruit sacré de l'Afrique, notre jus de Baobab est une source exceptionnelle de Vitamine C, Calcium et Fibres. Un goût onctueux et unique.
+                        </p>
+                        <div class="product-tags">
+                            <span class="product-tag">#Vitamine C</span>
+                            <span class="product-tag">#Calcium</span>
+                            <span class="product-tag">#Énergie</span>
+                        </div>
+                        <button class="product-btn">En savoir plus</button>
+                    </div>
+                </div>
+                
+                <!-- OSEILLE -->
+                <div class="product-card reveal">
+                    <div class="product-image-wrapper">
+                        <img src="https://www.genspark.ai/api/files/s/KCJt4MRW" alt="FLAVOR Oseille" class="product-image">
+                        <div class="product-badge badge-oseille">Saveur Intense</div>
+                        <div class="product-overlay">
+                            <p class="product-overlay-text">
+                                Le Bissap rouge, roi des boissons africaines traditionnelles. Notre jus d'Oseille combine tradition et modernité pour une expérience rafraîchissante inoubliable.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">FLAVOR™ Oseille</h3>
+                        <p class="product-description">
+                            Le Bissap rouge, roi des boissons africaines. Riche en antioxydants, notre jus d'Oseille est rafraîchissant, acidulé et bon pour le cœur.
+                        </p>
+                        <div class="product-tags">
+                            <span class="product-tag">#Antioxydant</span>
+                            <span class="product-tag">#Rafraîchissant</span>
+                            <span class="product-tag">#Cœur</span>
+                        </div>
+                        <button class="product-btn">En savoir plus</button>
+                    </div>
+                </div>
+                
+                <!-- GINGEMBRE -->
+                <div class="product-card reveal">
+                    <div class="product-image-wrapper">
+                        <img src="https://www.genspark.ai/api/files/s/3IcdKjhD" alt="FLAVOR Gingembre" class="product-image">
+                        <div class="product-badge badge-gingembre">Saveur Tonique</div>
+                        <div class="product-overlay">
+                            <p class="product-overlay-text">
+                                Le Gingembre, épice ancestrale aux mille vertus. Notre jus combine force et douceur pour un réveil énergisant et un boost immunitaire naturel.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">FLAVOR™ Gingembre</h3>
+                        <p class="product-description">
+                            Le Gingembre, épice millénaire aux vertus digestives et immunitaires. Un jus tonifiant, épicé et énergisant pour bien commencer la journée.
+                        </p>
+                        <div class="product-tags">
+                            <span class="product-tag">#Digestif</span>
+                            <span class="product-tag">#Immunité</span>
+                            <span class="product-tag">#Énergie</span>
+                        </div>
+                        <button class="product-btn">En savoir plus</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="products-gallery reveal">
+                <div class="gallery-item">
+                    <img src="https://www.genspark.ai/api/files/s/ZbHY58zP" alt="NJCG Products Collection">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.genspark.ai/api/files/s/OChUbb5t" alt="NJCG Team and Products">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section class="why-us section-padding">
+        <div class="container">
+            <div class="badge badge-gold" style="margin: 0 auto 30px; display: table;">Excellence</div>
+            <h2 class="section-title">Pourquoi Choisir FLAVOR™ ?</h2>
+            <div class="title-decoration"></div>
+            <p class="section-subtitle">L'engagement qualité qui fait toute la différence</p>
+            
+            <div class="advantages-grid reveal">
+                <div class="advantage-card">
+                    <div class="advantage-icon">✅</div>
+                    <div class="advantage-title">100% Naturel</div>
+                    <p class="advantage-text">Aucun conservateur, colorant ou arôme artificiel. Juste la pureté de la nature.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">✅</div>
+                    <div class="advantage-title">Sans Conservateurs</div>
+                    <p class="advantage-text">Fraîcheur garantie sans additifs chimiques. La nature comme seul conservateur.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">✅</div>
+                    <div class="advantage-title">Fait au Cameroun</div>
+                    <p class="advantage-text">Production locale à Garoua. Fiers de notre identité camerounaise.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">✅</div>
+                    <div class="advantage-title">Ingrédients Locaux</div>
+                    <p class="advantage-text">Partenariat avec producteurs locaux. Circuit court pour qualité optimale.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">✅</div>
+                    <div class="advantage-title">Production Artisanale</div>
+                    <p class="advantage-text">Savoir-faire traditionnel et techniques modernes pour excellence garantie.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">✅</div>
+                    <div class="advantage-title">Goût Authentique</div>
+                    <p class="advantage-text">Saveurs vraies et intenses. L'Afrique dans chaque gorgée.</p>
+                </div>
+            </div>
+            
+            <div class="testimonial reveal">
+                <p class="testimonial-quote">
+                    "Chaque gorgée de FLAVOR™ est un voyage au cœur de l'Afrique"
+                </p>
+                <p class="testimonial-author">— L'équipe NJCG</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INVEST SECTION -->
+    <section class="invest section-padding" id="invest">
+        <div class="container">
+            <div class="badge badge-gold" style="margin: 0 auto 30px; display: table;">💰 Opportunité d'Investissement</div>
+            <h2 class="section-title">Devenez Partenaire de NJCG</h2>
+            <div class="title-decoration"></div>
+            
+            <div class="invest-intro reveal">
+                <p>
+                    <strong>NJCG</strong> ouvre son capital aux investisseurs visionnaires. Rejoignez-nous et devenez actionnaire d'une entreprise en pleine croissance dans le secteur des boissons naturelles en Afrique. Ensemble, construisons l'avenir du bien-être naturel.
+                </p>
+            </div>
+            
+            <div class="invest-benefits reveal">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <div class="benefit-title">Dividendes Attractifs</div>
+                    <p class="benefit-text">Participez aux bénéfices d'une entreprise en croissance avec retours réguliers sur investissement.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">📊</div>
+                    <div class="benefit-title">Transparence Totale</div>
+                    <p class="benefit-text">Rapports trimestriels détaillés et accès aux données financières de l'entreprise.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🗳️</div>
+                    <div class="benefit-title">Droit de Vote</div>
+                    <p class="benefit-text">Participez aux décisions stratégiques lors des Assemblées Générales.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🍹</div>
+                    <div class="benefit-title">Avantages Exclusifs</div>
+                    <p class="benefit-text">Produits FLAVOR™ offerts annuellement et événements réservés aux actionnaires.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌍</div>
+                    <div class="benefit-title">Impact Positif</div>
+                    <p class="benefit-text">Contribuez au développement économique local et à l'emploi à Garoua.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <div class="benefit-title">Secteur Porteur</div>
+                    <p class="benefit-text">Marché des boissons naturelles en forte croissance en Afrique et dans le monde.</p>
+                </div>
+            </div>
+            
+            <div class="invest-form-wrapper reveal">
+                <h3 class="invest-form-title">📩 Formulaire de Demande d'Investissement</h3>
+                
+                <form id="investForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="lastName">Nom *</label>
+                            <input type="text" id="lastName" class="form-input" placeholder="Votre nom" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="firstName">Prénom *</label>
+                            <input type="text" id="firstName" class="form-input" placeholder="Votre prénom" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email Professionnel *</label>
+                            <input type="email" id="email" class="form-input" placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Téléphone *</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="+237 XXX XXX XXX" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="country">Pays *</label>
+                            <input type="text" id="country" class="form-input" placeholder="Votre pays" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="city">Ville *</label>
+                            <input type="text" id="city" class="form-input" placeholder="Votre ville" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label class="form-label" for="amount">Montant d'Investissement Envisagé *</label>
+                        <select id="amount" class="form-select" required>
+                            <option value="">-- Sélectionnez un montant --</option>
+                            <option value="<100k">Moins de 100 000 FCFA</option>
+                            <option value="100k-500k">100 000 - 500 000 FCFA</option>
+                            <option value="500k-1M">500 000 - 1 000 000 FCFA</option>
+                            <option value=">1M">Plus de 1 000 000 FCFA</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label class="form-label" for="message">Message / Questions</label>
+                        <textarea id="message" class="form-textarea" placeholder="Parlez-nous de votre intérêt pour NJCG et posez vos questions..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="form-submit">
+                        📩 Soumettre ma Demande d'Investissement
+                    </button>
+                    
+                    <p class="form-legal">
+                        Vos données sont confidentielles et protégées. Nous vous contacterons dans les 48 heures.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="badge badge-natural" style="margin: 0 auto 30px; display: table;">Contactez-Nous</div>
+            <h2 class="section-title">Parlons de Votre Projet</h2>
+            <div class="title-decoration"></div>
+            <p class="section-subtitle">Notre équipe est à votre écoute pour toute question</p>
+            
+            <div class="contact-content reveal">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Adresse</h3>
+                            <p>Garoua, Région du Nord<br>Cameroun, Afrique Centrale</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Email</h3>
+                            <p>contact@njcg-flavor.com<br>commercial@njcg-flavor.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Téléphone</h3>
+                            <p>+237 XXX XXX XXX<br>+237 YYY YYY YYY</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Horaires</h3>
+                            <p>Lundi - Vendredi : 8h00 - 18h00<br>Samedi : 9h00 - 13h00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-share-nodes"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Réseaux Sociaux</h3>
+                            <div class="social-links">
+                                <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                                <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Envoyez-nous un Message</h3>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Nom Complet *</label>
+                            <input type="text" id="contactName" class="form-input" placeholder="Votre nom complet" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" class="form-input" placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="contactSubject">Sujet *</label>
+                            <input type="text" id="contactSubject" class="form-input" placeholder="Sujet de votre message" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" class="form-textarea" placeholder="Écrivez votre message ici..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="form-submit">
+                            📤 Envoyer le Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-placeholder reveal">
+                <i class="fas fa-map-location-dot"></i> Garoua, Cameroun 📍
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">NJCG FLAVOR™</div>
+                    <p class="footer-tagline">
+                        L'Authenticité de la Nature en Bouteille. Jus naturels premium 100% camerounais. Baobab, Oseille, Gingembre — Les saveurs qui font du bien.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>À Propos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">Notre Histoire</a></li>
+                        <li><a href="#about">Nos Valeurs</a></li>
+                        <li><a href="#products">Nos Produits</a></li>
+                        <li><a href="#invest">Investir</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Produits</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products">FLAVOR™ Baobab</a></li>
+                        <li><a href="#products">FLAVOR™ Oseille</a></li>
+                        <li><a href="#products">FLAVOR™ Gingembre</a></li>
+                        <li><a href="#products">Tous les Produits</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p style="font-size: 14px; opacity: 0.85; margin-bottom: 16px;">
+                        Restez informé de nos nouveautés et offres spéciales
+                    </p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Votre email" required>
+                        <button type="submit" class="newsletter-btn">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2025 NJCG — Natural Juice Company Group. Tous droits réservés. | Garoua, Cameroun
+                </p>
+                <p class="footer-made-with">
+                    Fabriqué avec <i class="fas fa-heart"></i> au Cameroun
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="toast-message" id="toastMessage">Message envoyé avec succès !</div>
+    </div>
+
+    <script>
+        // ===== NAVBAR SCROLL EFFECT =====
+        const navbar = document.getElementById('navbar');
+        const hamburger = document.getElementById('hamburger');
+        const navbarMenu = document.getElementById('navbarMenu');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // ===== HAMBURGER MENU =====
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navbarMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking a link
+        document.querySelectorAll('.navbar-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navbarMenu.classList.remove('active');
+            });
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!navbar.contains(e.target)) {
+                hamburger.classList.remove('active');
+                navbarMenu.classList.remove('active');
+            }
+        });
+        
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // ===== SCROLL REVEAL ANIMATION =====
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = () => {
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('active');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll(); // Initial check
+        
+        // ===== COUNTER ANIMATION =====
+        const counters = document.querySelectorAll('.counter-number');
+        let counterAnimated = false;
+        
+        const animateCounters = () => {
+            const counterSection = document.querySelector('.about-counters');
+            if (!counterSection) return;
+            
+            const sectionTop = counterSection.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            if (sectionTop < windowHeight - 100 && !counterAnimated) {
+                counterAnimated = true;
+                
+                counters.forEach(counter => {
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    const duration = 2000; // 2 seconds
+                    const increment = target / (duration / 16); // 60fps
+                    let current = 0;
+                    
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current);
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target;
+                        }
+                    };
+                    
+                    updateCounter();
+                });
+            }
+        };
+        
+        window.addEventListener('scroll', animateCounters);
+        animateCounters(); // Initial check
+        
+        // ===== BACK TO TOP BUTTON =====
+        const backToTop = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // ===== TOAST NOTIFICATION =====
+        const toast = document.getElementById('toast');
+        const toastMessage = document.getElementById('toastMessage');
+        
+        function showToast(message, type = 'success') {
+            toastMessage.textContent = message;
+            toast.className = `toast toast-${type} show`;
+            
+            // Update icon based on type
+            const icon = toast.querySelector('.toast-icon i');
+            if (type === 'success') {
+                icon.className = 'fas fa-check-circle';
+            } else if (type === 'error') {
+                icon.className = 'fas fa-exclamation-circle';
+            }
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 4000);
+        }
+        
+        // ===== INVEST FORM VALIDATION & SUBMISSION =====
+        const investForm = document.getElementById('investForm');
+        
+        investForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                lastName: document.getElementById('lastName').value,
+                firstName: document.getElementById('firstName').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                country: document.getElementById('country').value,
+                city: document.getElementById('city').value,
+                amount: document.getElementById('amount').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Basic validation
+            if (!formData.email.includes('@')) {
+                showToast('Veuillez entrer une adresse email valide', 'error');
+                return;
+            }
+            
+            if (!formData.amount) {
+                showToast('Veuillez sélectionner un montant d\'investissement', 'error');
+                return;
+            }
+            
+            // Simulate form submission
+            console.log('Investment Form Data:', formData);
+            
+            // Show success message
+            showToast('✅ Demande d\'investissement envoyée avec succès ! Nous vous contacterons sous 48h.', 'success');
+            
+            // Reset form
+            investForm.reset();
+        });
+        
+        // ===== CONTACT FORM VALIDATION & SUBMISSION =====
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('contactName').value,
+                email: document.getElementById('contactEmail').value,
+                subject: document.getElementById('contactSubject').value,
+                message: document.getElementById('contactMessage').value
+            };
+            
+            // Basic validation
+            if (!formData.email.includes('@')) {
+                showToast('Veuillez entrer une adresse email valide', 'error');
+                return;
+            }
+            
+            // Simulate form submission
+            console.log('Contact Form Data:', formData);
+            
+            // Show success message
+            showToast('✅ Message envoyé avec succès ! Nous vous répondrons rapidement.', 'success');
+            
+            // Reset form
+            contactForm.reset();
+        });
+        
+        // ===== NEWSLETTER FORM =====
+        const newsletterForm = document.querySelector('.newsletter-form');
+        
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const email = newsletterForm.querySelector('.newsletter-input').value;
+            
+            if (!email.includes('@')) {
+                showToast('Veuillez entrer une adresse email valide', 'error');
+                return;
+            }
+            
+            console.log('Newsletter subscription:', email);
+            showToast('✅ Vous êtes maintenant abonné à notre newsletter !', 'success');
+            newsletterForm.reset();
+        });
+        
+        // ===== PARALLAX EFFECT FOR HERO =====
+        const heroBackground = document.querySelector('.hero-background');
+        
+        window.addEventListener('scroll', () => {
+            const scrolled = window.scrollY;
+            if (heroBackground && scrolled < window.innerHeight) {
+                heroBackground.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+        
+        // ===== PRODUCT BUTTONS =====
+        document.querySelectorAll('.product-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const productTitle = this.closest('.product-card').querySelector('.product-title').textContent;
+                showToast(`Plus d'informations sur ${productTitle} bientôt disponibles !`, 'success');
+            });
+        });
+        
+        // ===== FORM INPUT ANIMATIONS =====
+        const formInputs = document.querySelectorAll('.form-input, .form-textarea, .form-select');
+        
+        formInputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'scale(1.02)';
+                this.parentElement.style.transition = 'transform 0.3s ease';
+            });
+            
+            input.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'scale(1)';
+            });
+        });
+        
+        // ===== PRELOAD ANIMATIONS =====
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+        
+        // ===== LOG CONSOLE MESSAGE =====
+        console.log('%c🍹 NJCG - FLAVOR™ ', 'background: #1B5E20; color: #FFD700; font-size: 20px; padding: 10px; border-radius: 5px;');
+        console.log('%cNatural Juice Company Group - Site web officiel', 'font-size: 14px; color: #666;');
+        console.log('%cFabriqué avec ❤️ à Garoua, Cameroun', 'font-size: 12px; color: #999;');
+    </script>
+</body>
+</html>
